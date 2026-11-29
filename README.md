@@ -5,7 +5,7 @@ A step-by-step implementation of a GPT-2 (124M) language model in PyTorch, built
 **Tech stack:** Python, PyTorch, tiktoken, NumPy, Matplotlib, TensorFlow (only to read OpenAI's checkpoint)
 
 ---
-[![Open In Colab](https://colab.research.google.com/drive/1qq08-UizGrHCTEgMzlh74BHhl6QkX2Ad?usp=sharing)](https://colab.research.google.com/github/<username>/<repo>/blob/<branch>/path/to/notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/drive/1qq08-UizGrHCTEgMzlh74BHhl6QkX2Ad?usp=sharing)]
 ## What's Inside
 
 The notebook `GPT2_From_Scratch.ipynb` walks through the full pipeline in order.
